@@ -1,0 +1,56 @@
+.support-page {
+  box-sizing: border-box;
+  width: min(900px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 28px 0 34px;
+  color: #202326;
+  font-family: "Lucida Grande", "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.support-page *, .support-page *::before, .support-page *::after { box-sizing: border-box; }
+.support-intro { display: flex; align-items: center; gap: 24px; margin: 3px 0 26px; }
+.support-intro img { flex: 0 0 auto; width: 100px; height: 100px; }
+.support-intro h1, .support-page h2, .support-page h3, .support-page p { margin: 0; }
+.support-intro h1 { color: #151719; font-size: clamp(28px, 4.2vw, 43px); letter-spacing: -.045em; line-height: 1.2; }
+.support-intro p { margin-top: 8px; color: #505456; }
+.software-library { border: 1px solid #9d9fa1; border-radius: 7px; overflow: hidden; }
+.support-bar { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 4px 16px; border-bottom: 1px solid #a4a6a8; background: linear-gradient(#fcfcfc, #e7e8e9 45%, #d2d5d7 55%, #e5e6e7); }
+.support-bar h2 { font-size: 16px; line-height: 1.65; }
+.support-bar span { color: #494c4f; font-size: 12px; }
+.platforms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: linear-gradient(#fff 60%, #f6f7f7); }
+.platforms article { display: flex; flex-direction: column; align-items: flex-start; padding: 17px 18px 18px; }
+.platforms article + article { border-left: 1px solid #d8d9da; }
+.platforms h3 { font-size: 22px; line-height: 1.25; letter-spacing: -.03em; }
+.platforms p { color: #3f4547; font-size: 13px; line-height: 1.65; }
+.platforms .build { color: #62676a; font-size: 12px; margin: 3px 0 11px; }
+.support-page a { color: #005595; }
+.support-download { display: inline-flex; align-items: center; gap: 10px; margin-top: auto; padding-top: 16px; font-size: 13px; font-weight: 650; text-decoration: none; }
+.support-download span { display: inline-grid; place-items: center; width: 16px; height: 16px; border: 1px solid #88a8bd; border-radius: 50%; color: #155986; font: bold 12px/1 Arial, sans-serif; background: linear-gradient(#fdffff, #d6e7ef); }
+.support-page a:hover, .support-page a:focus-visible { text-decoration: underline; }
+.support-details { display: grid; grid-template-columns: 1.48fr 1fr; gap: 36px; margin-top: 32px; }
+.support-details h2 { padding-bottom: 7px; border-bottom: 1px solid #bcbfc1; font-size: 21px; letter-spacing: -.03em; line-height: 1.4; }
+.support-steps { padding: 0; margin: 15px 0 0; list-style: none; counter-reset: step; }
+.support-steps li { position: relative; padding-left: 32px; counter-increment: step; }
+.support-steps li + li { margin-top: 12px; }
+.support-steps li::before { position: absolute; top: 2px; left: 0; width: 21px; height: 21px; border: 1px solid #b4babf; border-radius: 50%; background: linear-gradient(#fff, #e7eaec); color: #394651; content: counter(step); text-align: center; font: bold 13px/19px Arial, sans-serif; }
+.support-steps h3 { font-size: 15px; line-height: 1.6; }
+.support-steps p, .support-faq p { color: #484d50; font-size: 13px; }
+.support-faq details { border-bottom: 1px solid #dcddde; }
+.support-faq summary { cursor: pointer; color: #174e74; font-weight: 600; padding: 11px 0; }
+.support-faq p { padding: 0 0 12px; }
+.support-textlink { display: inline-block; margin-top: 12px; text-decoration: none; font-size: 13px; }
+.support-page :focus-visible { outline: 2px solid #06629f; outline-offset: 2px; }
+@media (max-width: 680px) {
+  .support-page { width: calc(100% - 28px); padding: 18px 0 25px; }
+  .support-intro { gap: 12px; margin: 0 0 20px; }
+  .support-intro img { width: 72px; height: 72px; }
+  .support-intro p { font-size: 13px; line-height: 1.5; }
+  .platforms { display: block; }
+  .platforms article { padding: 14px 16px; }
+  .platforms article + article { border-left: 0; border-top: 1px solid #d8d9da; }
+  .platforms .build { margin: 2px 0 6px; }
+  .support-download { padding-top: 7px; }
+  .support-details { display: block; margin-top: 24px; }
+  .support-faq { margin-top: 22px; }
+}
